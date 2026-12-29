@@ -47,7 +47,7 @@ goal of becoming a Cloud Security Engineer.
 
 | Ticket | Project | Status |
 |--------|---------|--------|
-| [AZ-001](./AZ-001-Azure-Environment-Setup/) | Azure Environment Setup | [Write-Up]( https://github.com/dariushill/azure-cloud-engineering-labs/blob/main/AZ%20-001%20Azure%20Environment%20Setup/AZ-001%20lab.md) |
+| [AZ-001]([./AZ-001-Azure-Environment-Setup/](https://github.com/dariushill/azure-cloud-engineering-labs/blob/main/AZ%20-001%20Azure%20Environment%20Setup/AZ-001%20lab.md)) | Azure Environment Setup | Complete  |
 | AZ-002 | Resource Organization and Governance | Planned |
 | AZ-003 | Identity Management | Planned |
 | AZ-004 | Role-Based Access Control | Planned |
