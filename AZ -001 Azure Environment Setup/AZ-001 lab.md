@@ -47,6 +47,7 @@ az account show
 ```
 
 ### Evidence
+<img width="975" height="425" alt="image" src="https://github.com/user-attachments/assets/9b0b192e-915b-47b4-b408-81d4a2a4e5d2" />
 
 
 
@@ -67,6 +68,7 @@ Get-AzContext
 ```
 
 ### Evidence
+<img width="975" height="170" alt="image" src="https://github.com/user-attachments/assets/69f22c45-71ae-43bb-b9f6-83193d5640b1" />
 
 
 ### Step 5 - Create rg-secure-lab using Azure CLI
@@ -83,6 +85,7 @@ Get-AzResourceGroup
 ``` 
 
 ### Evidence
+<img width="975" height="279" alt="image" src="https://github.com/user-attachments/assets/b97ab0bb-07cf-452c-9e37-911bf03cca15" />
 
 
 
